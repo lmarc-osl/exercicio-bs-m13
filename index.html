@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biomas Naturais</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <style>
+        .carousel-inner img {
+            margin-top: 20px;
+            max-height: 90vh;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="70" tabindex="0">
+
+    <!-- Cabeçalho -->
+    <header id="cabecalho">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+            <div class="container">
+                <h1 class="navbar-brand mb-0 text-primary">Biomas Naturais</h1>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Alternar menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="menu">
+                    <ul class="navbar-nav nav-pills">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#explore">Explore</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Carrossel -->
+    <section id="inicio" class="carousel-container">
+        <div id="carousel-main" class="carousel carousel-fade slide" data-bs-ride="carousel">
+            <!-- Indicadores -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carousel-main" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carousel-main" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carousel-main" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <!-- Itens -->
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="3000">
+                    <img src="./deserto.jpg" class="d-block w-100" alt="Desertos do Arizona">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Desertos do Arizona</h2>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="./floresta.png" class="d-block w-100" alt="Florestas Apalaches">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Florestas Apalaches</h2>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="./inverno.png" class="d-block w-100" alt="Florestas Boreais do Alaska">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Florestas Boreais do Alaska</h2>
+                    </div>
+                </div>
+            </div>
+            <!-- Controles -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel-main" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel-main" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Seção Explore -->
+    <section id="explore" class="d-flex justify-content-center align-items-center py-5">
+        <div class="col-12 col-md-10">
+            <h2 class="mt-4 mb-3 text-primary text-center">Explore biomas norte-americanos</h2>
+            <p class="lead p-4" style="text-align: justify;">A costa oeste da América do Norte é um mosaico de paisagens deslumbrantes, onde a natureza se revela em toda a sua diversidade. No coração dessa região, estendem-se os desertos do Arizona, com suas vastas planícies áridas pontuadas por cactos imponentes e formações rochosas esculpidas pelo tempo. Sob o céu de um azul intenso, o calor do dia contrasta com as noites frescas, e cada pôr do sol pinta o horizonte com tons de fogo. Entre cânions profundos, trilhas sinuosas e o silêncio quase sagrado do deserto, o Arizona convida a uma jornada de contemplação e descoberta — um lugar onde o passado geológico e a cultura local se encontram para criar uma experiência única.</p>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./deserto-v.jpg" class="card-img-top" alt="Paisagem do Deserto do Arizona">
+                        <div class="card-body">
+                            <h5 class="card-title">Arizona Deserto</h5>
+                            <p class="card-text">Paisagens áridas e imponentes formações rochosas, com o charme único do deserto norte-americano.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button type="button" class="btn btn-primary w-100">Confira</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./floresta-v.png" class="card-img-top" alt="Paisagem das Florestas Apalaches">
+                        <div class="card-body">
+                            <h5 class="card-title">Florestas Apalaches</h5>
+                            <p class="card-text">Montanhas cobertas por densas florestas, com fauna e flora diversificadas ao longo das estações.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button type="button" class="btn btn-primary w-100">Confira</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="./inverno-v.png" class="card-img-top" alt="Paisagem das Florestas Boreais do Alaska">
+                        <div class="card-body">
+                            <h5 class="card-title">Florestas Boreais do Alaska</h5>
+                            <p class="card-text">Regiões frias e intocadas, onde a neve cobre vastas áreas e a natureza permanece selvagem.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button type="button" class="btn btn-primary w-100">Confira</button>
+                        </div>
+                    </div>
+                    
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário -->
+    <section id="contato" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Entre em Contato</h2>
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Nome" required>
+                </div>
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Sobrenome" required>
+                </div>
+                <div class="col-md-6">
+                    <input type="tel" class="form-control" placeholder="Telefone">
+                </div>
+                <div class="col-md-6">
+                    <input type="email" class="form-control" placeholder="Email" required>
+                </div>
+                <div class="col-12">
+                    <textarea class="form-control" rows="4" placeholder="Mensagem"></textarea>
+                </div>
+                <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-primary px-5">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <p class="mb-0">Marcos Gomes © 2025 | Todos os Direitos Reservados</p>
+    </footer>
+
+    <script src="lib/bootstrap.bundle.min.js"></script>
+</body>
+</html>
